@@ -6,7 +6,6 @@ A simplified Splitwise-inspired expense tracking app built with React, Bun, Expr
 
 - **Frontend:** https://splitwise-clone-coral-xi.vercel.app
 - **Backend:** https://splitwise-clone-aq0k.onrender.com
-- **GitHub:** https://github.com/RjyavardhanSingh/splitwise-clone
 
 ## Tech Stack
 
@@ -102,8 +101,7 @@ The AI acted as a junior engineer that asked detailed product and engineering qu
 | # | File/URL | Description |
 |---|---|---|
 | 1 | [Frontend URL](https://splitwise-clone-coral-xi.vercel.app) | Public deployed app |
-| 2 | [GitHub Repository](https://github.com/RjyavardhanSingh/splitwise-clone) | Source code |
-| 3 | [README.md](./README.md) | This file — setup instructions |
-| 4 | [BUILD_PLAN.md](./BUILD_PLAN.md) | Build plan with research, scope, architecture, tradeoffs |
-| 5 | [AI_CONTEXT.md](./AI_CONTEXT.md) | Full working context used to generate the app |
-| 6 | Prompts | Documented in AI_CONTEXT.md §13 |
+| 2 | [README.md](./README.md) | This file — setup instructions |
+| 3 | [BUILD_PLAN.md](./BUILD_PLAN.md) | Build plan with research, scope, architecture, tradeoffs |
+| 4 | [AI_CONTEXT.md](./AI_CONTEXT.md) | Full working context used to generate the app |
+| 5 | Prompts | Documented in AI_CONTEXT.md §13 |
